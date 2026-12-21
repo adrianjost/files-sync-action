@@ -27,7 +27,7 @@
 		"rimraf": "^6.1.4"
 	},
 	"devDependencies": {
-		"@vercel/ncc": "^0.45.0",
+		"@vercel/ncc": "^0.45.1",
 		"eslint": "^8.57.0",
 		"eslint-config-prettier": "^10.2.0",
 		"eslint-plugin-node": "^11.1.0",
